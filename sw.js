@@ -1,7 +1,7 @@
 // Golf Foursome — service worker
 // IMPORTANTE: cada vez que subas un index.html nuevo, cambia VERSION
 // (por ejemplo 'gf-2.3'). Eso es lo que avisa a los teléfonos que hay actualización.
-const VERSION = 'gf-3.0';
+const VERSION = 'gf-3.1';
 const FILES = ['./', './index.html', './manifest.webmanifest',
                './icon-180.png', './icon-192.png', './icon-512.png'];
 
